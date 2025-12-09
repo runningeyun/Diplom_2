@@ -15,5 +15,5 @@ def generate_user_data():
 
 def get_token_header(user):
     full_token = user.json()['accessToken']
-    token = full_token.split()[1]
+    token = full_token.split()[1].strip()
     return {"Authorization": f"Bearer {token}"}
